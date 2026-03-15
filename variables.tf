@@ -1,11 +1,13 @@
 # Define config variables
-variable "labelPrefix" {
+variable "label_prefix" {
   type        = string
   description = "Your college username. This will form the beginning of various resource names."
 }
 
 variable "region" {
-  default = "westus3"
+  type    = string
+  default = "canadacentral"
+  description = "Azure region where resources will be deployed"
 }
 
 variable "admin_username" {
